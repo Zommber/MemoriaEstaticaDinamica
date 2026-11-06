@@ -1,0 +1,7 @@
+﻿09:20:33.98 Contactos:1: Se inició la sesión de recarga activa.
+09:25:58.54 Error C:\Users\Huawei\source\repos\Contactos\Contactos\Form1.Designer.cs (línea 27): error CS1002: Se esperaba ;
+09:25:58.55 Se encontraron cambios no válidos. Consulte la ventana Lista de errores para corregir estos problemas.
+09:26:25.11 Error C:\Users\Huawei\source\repos\Contactos\Contactos\Form1.Designer.cs (línea 27): error CS1002: Se esperaba ;
+09:26:25.11 Se encontraron cambios no válidos. Consulte la ventana Lista de errores para corregir estos problemas.
+09:27:02.13 Error C:\Users\Huawei\source\repos\Contactos\Contactos\Form1.Designer.cs (línea 27): error CS1002: Se esperaba ;
+09:27:02.13 Se encontraron cambios no válidos. Consulte la ventana Lista de errores para corregir estos problemas.
